@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Jin Oppa Birthday Surprise 💜</title>
+<style>
+*{box-sizing:border-box}body{margin:0;min-height:100vh;font-family:Georgia,serif;color:#fff;background:radial-gradient(circle at top,#56358b,#21113e 65%,#10091e);text-align:center;overflow-x:hidden}
+main{max-width:850px;margin:auto;padding:28px 18px 60px;position:relative;z-index:2}
+h1{font-size:clamp(2rem,6vw,3.5rem);margin:18px 0 8px;color:#ffe6ff;text-shadow:0 0 18px #d69aff}
+.subtitle{font-family:Arial,sans-serif;color:#ead8ff}
+.photo-wrap{width:min(72vw,310px);margin:20px auto 16px;padding:9px;border-radius:22px;background:linear-gradient(135deg,#fff1ff,#b98bff,#fff);box-shadow:0 0 30px #d7aaff88}
+.photo-wrap img{display:block;width:100%;height:auto;max-height:390px;object-fit:cover;border-radius:15px}
+button{border:0;border-radius:30px;padding:14px 25px;margin:10px;background:#f4d8ff;color:#35145a;font-size:1rem;font-weight:bold;cursor:pointer;box-shadow:0 5px 18px #08001666}
+button:hover{transform:translateY(-2px)}
+#letter{display:none;margin:24px auto;padding:24px;max-width:650px;background:#fff7ff;color:#48245f;border-radius:18px;line-height:1.7;box-shadow:0 0 28px #e8bfff66}
+#letter h2{color:#7b3e9f}
+.banner{margin:18px auto;padding:18px;border:2px solid #f4d8ff;border-radius:16px;background:#ffffff16;font-size:clamp(1.2rem,4vw,2rem);font-weight:bold;letter-spacing:1px;color:#ffe9ff}
+#status{font:14px Arial,sans-serif;color:#e5d2ff;min-height:22px}
+.balloon{position:fixed;bottom:-130px;width:52px;height:68px;border-radius:50% 50% 46% 46%;z-index:1;animation:float 13s linear infinite;opacity:.9}
+.balloon:after{content:"";position:absolute;left:25px;top:66px;width:1px;height:90px;background:#ffffff99}
+.b1{left:5%;background:#ff79c6;animation-delay:0s}.b2{left:22%;background:#a78bfa;animation-delay:3s}.b3{right:18%;background:#ffd166;animation-delay:1s}.b4{right:4%;background:#80eddf;animation-delay:5s}.b5{left:48%;background:#ff9f9f;animation-delay:7s}
+@keyframes float{0%{transform:translateY(0) rotate(-8deg)}100%{transform:translateY(-125vh) rotate(12deg)}}
+.small{font:13px Arial,sans-serif;color:#d8c2ef;margin-top:18px}
+.voice-panel{margin:14px auto 20px;font:14px Arial,sans-serif;color:#f1ddff}
+.voice-panel select{display:block;margin:8px auto;padding:10px 14px;border:1px solid #e7c5ff;border-radius:18px;max-width:90%;background:#fff7ff;color:#48245f}
+.voice-panel p{font-size:12px;color:#d8c2ef}
+.fan-chant{margin:20px auto;padding:20px;border:1px solid #e8c8ff;border-radius:18px;background:linear-gradient(135deg,#6f3c9b88,#321858cc);font-family:Arial,sans-serif;line-height:1.9}
+.fan-chant strong{display:block;color:#ffe5ff;font-size:1.15rem;letter-spacing:1px}
+.fan-chant .chant{font-weight:bold;color:#f7d8ff;font-size:1.05rem}
+</style>
+</head>
+<body>
+<div class="balloon b1"></div><div class="balloon b2"></div><div class="balloon b3"></div><div class="balloon b4"></div><div class="balloon b5"></div>
+<main>
+<div class="banner">🎁 YOU ARE LOVED, JIN OPPA 🎁</div>
+<h1>Happy Birthday, Jin Oppa! 💜</h1>
+<p class="subtitle">A little birthday surprise from me, with love 💜</p>
+<section class="fan-chant">
+  <strong>💜 A SPECIAL CELEBRATION JUST FOR YOU 💜</strong>
+  <div class="chant">KIM SEOKJIN! KIM SEOKJIN! 🎉</div>
+  <div>Worldwide Handsome, today is YOUR day!</div>
+  <div class="chant">HAPPY JIN DAY! HAPPY JIN DAY! 🎂</div>
+  <div>One little purple celebration, made especially for Jin Oppa. 💜</div>
+</section>
+
+<button id="start">OPEN THE SURPRISE 🎉</button>
+<button id="letterBtn" style="display:none">OPEN YOUR ARMY LETTER 💌</button>
+<div id="status">Tap “OPEN THE SURPRISE” to start the birthday song.</div>
+<div class="voice-panel">
+  <label for="voiceChoice">Birthday greeting voice</label>
+  <select id="voiceChoice"><option value="">Loading available voices…</option></select>
+  <p>Choose a voice that sounds best on your device. 💜</p>
+</div>
+<section id="letter">
+<h2>Dear Jin Oppa, 💜</h2>
+<p>Happy birthday to you! Thank you for sharing your talent, warmth, laughter and music with us. May your new year be filled with happiness, good health, peace and beautiful moments.</p>
+<p>To our Worldwide Handsome: thank you for the smiles, the music, the laughter and the memories. We are celebrating not just your birthday, but the happiness you have shared with me and so many fans.</p>
+<p>May your year be full of bright stages, peaceful days, exciting dreams and countless reasons to laugh. Today my little purple celebration is shining for you!</p>
+<p class="chant">KIM SEOKJIN! HAPPY JIN DAY! 💜🎉</p>
+<p><strong>WE ARMY LOVE YOU. 💜</strong></p>
+<h2>🎂 Happy Birthday, Jin Oppa! 🎂</h2>
+</section>
+<div id="extras" style="display:none;margin:28px auto;max-width:700px">
+  <section class="banner" style="background:#ffffff18">
+    💜 A PURPLE OCEAN FOR JIN 💜
+    <p style="font:16px Arial,sans-serif;line-height:1.6">I'm sending you love, cheers and the warmest birthday wishes. This little purple surprise is made just for you, Jin Oppa!</p>
+    <p style="font-size:18px">💜 💜 💜 HAPPY JIN DAY! 💜 💜 💜</p>
+  </section>
+  <button id="wishBtn">REVEAL A SECRET WISH 💌</button>
+  <div id="wish" style="display:none;background:#fff7ff;color:#48245f;border-radius:16px;padding:20px;line-height:1.7;margin:12px auto">
+    Jin Oppa, may your dreams keep growing, your hard work bring you joy, and your days be filled with people who care about you. Keep shining! 💜
+  </div>
+  <button id="confettiBtn">MAKE IT RAIN CONFETTI 🎊</button>
+  <div id="confetti" aria-hidden="true" style="font-size:25px;line-height:1.8;min-height:36px"></div>
+  <button id="memoryBtn">OPEN ARMY LOVE NOTES 💜</button>
+  <div id="memories" style="display:none;background:#fff7ff;color:#48245f;border-radius:16px;padding:18px;margin:12px auto;line-height:1.8">
+    <p>💜 Your music makes ordinary days brighter. Thank you for being you.</p>
+    <p>🌟 Thank you for sharing your talents with the world.</p>
+    <p>🎂 Today, I'm celebrating you, Jin Oppa!</p>
+    <p>💜 WE ARMY LOVE YOU.</p>
+  </div>
+  <button id="finalBtn">ONE LAST SURPRISE 🎁</button>
+  <div id="finalSurprise" style="display:none;background:linear-gradient(135deg,#fbe3ff,#d8c4ff);color:#48245f;border-radius:18px;padding:24px;margin:12px auto;line-height:1.7">
+    <div style="font-size:48px">🎂💜🎈</div>
+    <h2>YOU ARE LOVED, JIN OPPA!</h2>
+    <p>May this year be as wonderful as the happiness you share with ARMY.</p>
+    <strong>HAPPY BIRTHDAY! 🎉</strong>
+  </div>
+</div>
+<p class="small">Music starts after you press the surprise button. Use “STOP MUSIC” whenever you like.</p>
+<button id="stop" style="display:none">STOP MUSIC</button>
+</main>
+<script>
+let audioCtx=null, timer=null, musicOn=false, noteIndex=0, lyricTimer=null;
+const notes=[392,392,440,392,523,494,392,392,440,392,587,523,392,392,784,659,523,494,440,698,698,659,523,587,523];
+const durations=[.32,.32,.64,.64,.64,1.0,.32,.32,.64,.64,.64,1.0,.32,.32,.64,.64,.64,.64,1.0,.32,.32,.64,.64,.64,1.0];
+function playNote(){
+ if(!musicOn)return;
+ if(!audioCtx)audioCtx=new (window.AudioContext||window.webkitAudioContext)();
+ const osc=audioCtx.createOscillator(), gain=audioCtx.createGain();
+ osc.type='sine';osc.frequency.value=notes[noteIndex];
+ gain.gain.setValueAtTime(.0001,audioCtx.currentTime);
+ gain.gain.exponentialRampToValueAtTime(.13,audioCtx.currentTime+.025);
+ gain.gain.exponentialRampToValueAtTime(.0001,audioCtx.currentTime+.28);
+ osc.connect(gain);gain.connect(audioCtx.destination);osc.start();osc.stop(audioCtx.currentTime+.3);
+ const d=durations[noteIndex]*1000;noteIndex++;
+ if(noteIndex>=notes.length)noteIndex=0;
+ timer=setTimeout(playNote,d);
+}
+const voiceChoice=document.getElementById('voiceChoice');
+let availableVoices=[];
+function loadVoices(){
+ if(!('speechSynthesis' in window)) {
+   voiceChoice.innerHTML='<option value="">Voice playback unavailable</option>';
+   return;
+ }
+ availableVoices=speechSynthesis.getVoices();
+ const english=availableVoices.filter(v=>/^en([_-]|$)/i.test(v.lang));
+ const choices=english.length?english:availableVoices;
+ voiceChoice.innerHTML='';
+ if(!choices.length){
+   voiceChoice.innerHTML='<option value="">Default device voice</option>';
+   return;
+ }
+ choices.forEach((v)=>{
+   const option=document.createElement('option');
+   option.value=v.name;
+   option.textContent=v.name+' ('+v.lang+')';
+   voiceChoice.appendChild(option);
+ });
+ // Prefer a natural-sounding English voice when the browser offers one.
+ const preferred=choices.find(v=>/natural|neural|premium|samantha|aria|jenny|zira|google us english/i.test(v.name))||choices[0];
+ voiceChoice.value=preferred.name;
+}
+loadVoices();
+if('speechSynthesis' in window) speechSynthesis.onvoiceschanged=loadVoices;
+
+function speakBirthday(){
+ if(!('speechSynthesis'in window))return;
+ speechSynthesis.cancel();
+ const greeting=new SpeechSynthesisUtterance('Happy birthday, Jin.');
+ const chosen=availableVoices.find(v=>v.name===voiceChoice.value);
+ if(chosen) greeting.voice=chosen;
+ greeting.rate=0.9;
+ greeting.pitch=1.0;
+ greeting.volume=1;
+ speechSynthesis.speak(greeting);
+}
+document.getElementById('start').addEventListener('click',()=>{
+ if(!musicOn){musicOn=true;noteIndex=0;playNote();speakBirthday();document.getElementById('stop').style.display='inline-block';document.getElementById('status').textContent='🎶 Happy birthday, Jin! Your birthday music is playing!';}
+ document.getElementById('start').textContent='THE SURPRISE IS OPEN! 🎉';
+ document.getElementById('letterBtn').style.display='inline-block';
+});
+document.getElementById('letterBtn').addEventListener('click',()=>{
+ document.getElementById('letter').style.display='block';
+ document.getElementById('letterBtn').style.display='none';
+ document.getElementById('extras').style.display='block';
+ document.getElementById('status').textContent='💜 Your ARMY letter is open. More surprises are waiting below!';
+ window.scrollTo({top:document.body.scrollHeight,behavior:'smooth'});
+});
+document.getElementById('wishBtn').addEventListener('click',()=>{
+ document.getElementById('wish').style.display='block';
+ document.getElementById('wishBtn').textContent='SECRET WISH REVEALED 💜';
+});
+document.getElementById('memoryBtn').addEventListener('click',()=>{
+ document.getElementById('memories').style.display='block';
+ document.getElementById('memoryBtn').textContent='ARMY LOVE NOTES OPEN 💜';
+});
+document.getElementById('confettiBtn').addEventListener('click',()=>{
+ const area=document.getElementById('confetti');
+ const pieces=['🎉','✨','💜','🎊','🌟','🎈'];
+ area.textContent=Array.from({length:32},()=>pieces[Math.floor(Math.random()*pieces.length)]).join(' ');
+ document.getElementById('confettiBtn').textContent='CELEBRATION! 🎊';
+});
+document.getElementById('finalBtn').addEventListener('click',()=>{
+ document.getElementById('finalSurprise').style.display='block';
+ document.getElementById('finalBtn').textContent='SURPRISE OPENED! 💜';
+});
+document.getElementById('stop').addEventListener('click',()=>{
+ musicOn=false;clearTimeout(timer);if('speechSynthesis'in window)speechSynthesis.cancel();
+ if(audioCtx)audioCtx.suspend();
+ document.getElementById('status').textContent='Music stopped.';
+ document.getElementById('stop').textContent='MUSIC STOPPED';
+});
+</script>
+</body>
+</html>
